@@ -1,5 +1,5 @@
 {% set name = "pitot" %}
-{% set version = "0.3.2" %}
+{% set version = "0.4.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/pitot-{{ version }}.tar.gz
-  sha256: 97247d6b70165b3c05fefbf0ae631cfb13ebba71aa71e287c5c0c5d2b2c9f495
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pitot-{{ version }}.tar.gz
+  sha256: e7a87abae4ad3d2dbd5c36f02098db4e3e3a2abccea654a7ee87df792659dd77
 
 build:
   noarch: python
